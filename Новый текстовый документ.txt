@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тест TazaAir</title>
+</head>
+<body>
+  <h1 style="color: green; text-align: center;">TazaAir работает!</h1>
+  <p>Если видишь это — файл открылся правильно.</p>
+  <p>Звони: <a href="tel:+77772820058">+7 (777) 282-00-58</a></p>
+</body>
+</html>
